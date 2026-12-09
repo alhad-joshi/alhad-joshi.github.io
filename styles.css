@@ -208,28 +208,47 @@ code { font-family: var(--mono); font-size: .88em; background: var(--surface); p
 .resume-role p { margin: 2px 0 0; color: #393939; font-size: 8.7px; line-height: 1.35; }
 .resume-bottom-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .resume-bottom-grid .resume-section p { font-size: 8.8px; line-height: 1.45; }
-.architecture-dialog { width: min(900px, calc(100% - 28px)); max-width: 900px; max-height: min(86vh, 820px); padding: 0; border: 1px solid var(--line-strong); border-radius: 0; background: white; color: var(--ink); box-shadow: 0 25px 90px rgba(0,0,0,.24); }
-.architecture-dialog::backdrop { background: rgba(22,22,22,.52); }
-.dialog-head { display: flex; align-items: start; justify-content: space-between; gap: 20px; padding: 19px 22px 14px; border-bottom: 1px solid var(--line); }
+.architecture-dialog { width: min(1180px, calc(100% - 28px)); max-width: 1180px; max-height: min(92vh, 980px); padding: 0; border: 1px solid var(--line-strong); border-radius: 0; background: white; color: var(--ink); box-shadow: 0 25px 90px rgba(0,0,0,.24); overflow-y: auto; }
+.architecture-dialog::backdrop { background: rgba(22,22,22,.58); }
+.dialog-head { position: sticky; top: 0; z-index: 5; display: flex; align-items: start; justify-content: space-between; gap: 20px; padding: 19px 22px 14px; border-bottom: 1px solid var(--line); background: #fff; }
 .dialog-head h2 { margin: 0; font-size: 22px; line-height: 1.2; }
 .dialog-head p { color: var(--muted); font-size: 11px; margin: 5px 0 0; }
-.dialog-close { width: 33px; height: 33px; background: white; border: 1px solid var(--line); color: var(--ink); cursor: pointer; font-size: 23px; line-height: 1; }
+.dialog-close { width: 33px; height: 33px; flex: 0 0 auto; background: white; border: 1px solid var(--line); color: var(--ink); cursor: pointer; font-size: 23px; line-height: 1; }
 .dialog-close:hover { border-color: var(--blue); color: var(--blue); }
-.dialog-body { padding: 18px 22px 12px; }
-.diagram-flow { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(125px, 1fr); gap: 22px; overflow-x: auto; padding: 10px 4px 18px; }
-.diagram-node { position: relative; min-height: 108px; display: grid; align-content: start; gap: 7px; text-align: left; background: var(--surface); border: 1px solid var(--line); padding: 11px; cursor: pointer; }
-.diagram-node:not(:last-child)::after { content: "→"; position: absolute; left: calc(100% + 6px); top: 39px; width: 13px; color: var(--blue); text-align: center; font-size: 16px; pointer-events: none; }
-.diagram-node:hover, .diagram-node.is-selected { border-color: var(--blue); background: #edf4ff; }
-.diagram-index { color: var(--blue); font-family: var(--mono); font-size: 8px; }
-.diagram-node strong { font-size: 12px; line-height: 1.25; }
-.diagram-node small { color: var(--muted); font-size: 9px; }
-.node-inspector { background: var(--surface); border: 1px solid var(--line); padding: 14px 15px; min-height: 112px; }
+.dialog-body { padding: 16px 20px 14px; }
+.diagram-stage { width: 100%; overflow: auto; background: #fbfcfe; border: 1px solid var(--line); }
+.architecture-svg { display: block; width: 100%; min-width: 980px; height: auto; font-family: var(--font); }
+.svg-canvas-bg { fill: #fbfcfe; }
+.diagram-zone rect { fill: #f6f8fb; stroke: #cbd5e1; stroke-width: 1; stroke-dasharray: 5 4; }
+.diagram-zone.zone-blue rect { fill: #f2f7ff; stroke: #a7c5f7; }
+.diagram-zone.zone-green rect { fill: #f1f8f3; stroke: #b6d9c0; }
+.diagram-zone.zone-grey rect { fill: #f7f8fa; }
+.svg-zone-label { fill: #667085; font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: .07em; }
+.diagram-edge path { fill: none; stroke: #0f62fe; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.diagram-edge.is-dashed path { stroke: #7b8794; stroke-dasharray: 5 4; stroke-width: 1.7; }
+.svg-edge-label { font-family: var(--mono); font-size: 10px; font-weight: 600; fill: #344054; paint-order: stroke fill; stroke: #fbfcfe; stroke-width: 2.5px; stroke-linejoin: round; }
+.architecture-node-svg { cursor: pointer; outline: none; }
+.svg-node-box { fill: white; stroke: #c5ccd5; stroke-width: 1.4; }
+.svg-node-accent { fill: #7b8794; }
+.architecture-node-svg:hover .svg-node-box, .architecture-node-svg:focus .svg-node-box { stroke: #0f62fe; stroke-width: 2; }
+.architecture-node-svg.is-selected .svg-node-box { fill: #edf4ff; stroke: #0f62fe; stroke-width: 2.4; }
+.architecture-node-svg.is-selected .svg-node-accent { fill: #0f62fe; }
+.svg-node-label { font-family: var(--mono); font-size: 9px; font-weight: 600; letter-spacing: .035em; fill: #44546a; }
+.svg-node-title { font-size: 12px; font-weight: 600; fill: #161616; }
+.diagram-legend { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 18px; padding: 9px 3px 2px; color: var(--muted); font-size: 10px; }
+.diagram-legend > span { display: inline-flex; align-items: center; gap: 7px; }
+.legend-line { display: inline-block; width: 25px; border-top: 2px solid var(--blue); }
+.legend-line.is-dashed { border-top: 2px dashed #7b8794; }
+.legend-hint { margin-left: auto; color: #6b7280; font-family: var(--mono); font-size: 9px; text-transform: uppercase; }
+.diagram-detail-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(240px, .9fr); gap: 12px; margin-top: 13px; }
+.node-inspector { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--blue); padding: 13px 15px; min-height: 104px; }
 .node-inspector h3 { margin: 3px 0 5px; font-size: 15px; }
-.node-inspector p { margin: 0; color: var(--muted); font-size: 11px; }
+.node-inspector p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.55; }
 .node-inspector .micro-label { margin-bottom: 2px; }
-.blueprint-outcome { margin-top: 11px; border-left: 2px solid var(--green); padding: 4px 10px; background: var(--green-soft); }
-.blueprint-outcome p { margin: 0; color: #044317; font-size: 10px; }
-.architecture-dialog > .disclaimer-note { padding: 0 22px 16px; margin: 0; }
+.blueprint-outcome { border-left: 3px solid var(--green); padding: 12px 14px; background: var(--green-soft); }
+.blueprint-outcome p { margin: 4px 0 0; color: #044317; font-size: 11px; line-height: 1.5; }
+.diagram-note { margin: 9px 2px 0; color: var(--muted); font-size: 10px; line-height: 1.45; }
+.architecture-dialog > .disclaimer-note { padding: 0 20px 16px; margin: 0; }
 .toast { position: fixed; bottom: 18px; left: 50%; z-index: 1200; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; background: var(--ink); color: white; padding: 9px 13px; font-size: 11px; box-shadow: var(--shadow); transition: opacity .2s, transform .2s; }
 .toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
 .empty-project { grid-column: 1 / -1; padding: 13px 15px; border: 1px dashed var(--line-strong); background: white; color: var(--muted); font-size: 10px; }
@@ -301,10 +320,13 @@ code { font-family: var(--mono); font-size: .88em; background: var(--surface); p
   .resume-impact { grid-template-columns: 1fr; }
   .resume-role-heading { display: grid; gap: 0; }
   .resume-bottom-grid { grid-template-columns: 1fr; gap: 0; }
-  .diagram-flow { grid-auto-columns: 128px; }
   .dialog-head { padding: 14px; }
-  .dialog-body { padding: 12px 14px; }
-  .architecture-dialog > .disclaimer-note { padding: 0 14px 14px; }
+  .dialog-head h2 { font-size: 18px; }
+  .dialog-body { padding: 10px 12px; }
+  .architecture-svg { min-width: 980px; }
+  .diagram-detail-grid { grid-template-columns: 1fr; }
+  .legend-hint { margin-left: 0; }
+  .architecture-dialog > .disclaimer-note { padding: 0 12px 12px; }
 }
 
 @media print {
