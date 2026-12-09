@@ -1,49 +1,50 @@
-# Alhad Joshi — Engineering Portfolio (V7)
+# Alhad JOSHI — Engineering Portfolio (V9)
 
-A rebuilt, static portfolio for GitHub Pages. V7 keeps the Gemini-inspired page structure and makes the career timeline the main home for architecture context, with connected, selectable system diagrams available from each relevant milestone.
+A static, GitHub Pages portfolio focused on engineering leadership, Java and enterprise platforms, applied AI, integration, and production engineering. The career timeline is the main navigation structure; each relevant role includes a concise system summary and a link to its sanitised interactive architecture diagram.
 
-## What changed in V7
+## V9 updates
 
-V7 reduces repetition while keeping all eight interactive architecture popups reachable from their corresponding career entries. It also hides the independent-builds section until there is real project content.
+- Added a prominent note to every architecture popup: diagrams are high-level, sanitised illustrations rather than full implementation designs, with an email link for deeper technical discussion.
 
-- Simplified the page hierarchy: architecture one-line summaries and popup links now sit inside the relevant career milestones; the separate architecture gallery has been removed to avoid repeating the timeline.
-- Added a separate one-page executive résumé view with browser Print / Save as PDF.
-- Reorganised the career story into seven milestones across UBS, Credit Suisse, Citibank, Amazon, Oracle and Hewlett-Packard.
-- Kept the UBS story balanced: the AI / MCP + Nexus IQ work is prominent, with Java backend modernisation and LGTM / OpenTelemetry adoption shown as distinct engineering contributions.
-- Positioned the Flowable coverage result inside the NFRI project rather than as a headline career metric: 0% to 44% line / 66% class coverage within eight months.
-- Clarified the Credit Suisse Front-to-Back work: the F2B component synchronised the custom Front system with Temenos T24 using Temenos' Java interface; it does not claim development inside Temenos.
-- Separated the Compliance & Risk business audit-trail service from the document-archival microservice: encrypted CID storage/retrieval is shown only in the audit-trail flow; file extraction, PDF conversion and mainframe archival are shown separately.
-- Rebuilt all architecture popups as connected SVG system diagrams with system boundaries, directional flows, supporting paths, component selection and detail panels.
-- Added separate loan/mortgage migration and archival diagrams; separated business audit trail from document archival.
-- Corrected the UBS NFRI assignment framing and showed the task assignment, first review, internal team review and annual management reporting lifecycle.
-- Refined the AI/MCP, LGTM, F2B and Citibank routing diagrams using the clarifications from the portfolio discussion. Unknown LBM message types and exchange names remain abstracted.
-- Kept architecture diagrams illustrative and sanitised; they do not expose employer source architecture.
-- The Independent Builds section stays hidden while the project catalogue is empty. It appears automatically once at least one real project with a title and summary is added to `projects.js`.
-- Added responsive layout, keyboard-operable controls, reduced-motion support and print styling.
+## V8 updates
+
+- Standardised the visible name to **Alhad JOSHI**.
+- Added locations to the UBS project assignment and Credit Suisse experience entries. Citibank and Amazon are identified as Pune, India; Oracle and Hewlett-Packard as India.
+- Added a compact one-line page navigation after the competency filters: Career timeline, Engineering highlights, Capabilities and Contact.
+- Removed the personal phone number from the public portfolio and one-page résumé. Email and LinkedIn remain the public contact channels.
+- Generalised the résumé title and positioning to Java, enterprise platforms and applied AI; removed the growth/product-execution framing from the earlier targeted version.
+- Separated the Azure certification from Swiss work authorisation.
+
+## Portfolio structure
+
+1. Career trajectory — seven milestones with role context, outcomes and architecture summaries.
+2. Selected engineering highlights — applied AI, Java backend modernisation and observability.
+3. Capabilities and credentials — technical matrix, education, certification, work authorisation and languages.
+4. Contact — email and LinkedIn.
+
+The Independent Builds section stays hidden while `projects.js` contains no real project entries. It appears automatically once at least one project with a title and summary is added.
 
 ## Files
 
-- `index.html` — page structure and portfolio / résumé content
+- `index.html` — portfolio and résumé content
 - `styles.css` — responsive white / grey / cobalt visual design
-- `script.js` — filters, career navigation, SVG architecture diagrams and inspectors, tabs, print and copy-email interaction
-- `projects.js` — data for up to two independently built projects
-- `assets/favicon.svg` — simple AJ favicon
+- `script.js` — filters, timeline navigation, architecture diagrams and inspectors, tabs and print behaviour
+- `projects.js` — optional catalogue for independent projects
+- `assets/favicon.svg` — site favicon
 
 ## Preview locally
 
-Open `index.html` directly in a browser. For a local HTTP preview, run one of:
+Open `index.html` directly in a browser, or run a local HTTP server from this directory:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open `http://localhost:8000` from this folder.
-
-The font is loaded from Google Fonts when online; the page falls back to system sans-serif fonts when offline. The site has no build step, package manager or runtime backend.
+Then open `http://localhost:8000/`. The site has no build step, package manager or runtime backend. Google Fonts are used when online, with system-font fallbacks.
 
 ## Add independent projects
 
-Edit `projects.js` and add up to two project objects to `window.PORTFOLIO_PROJECTS`:
+Edit `projects.js` and add up to two public project objects to `window.PORTFOLIO_PROJECTS`. Example:
 
 ```js
 window.PORTFOLIO_PROJECTS = [
@@ -54,26 +55,25 @@ window.PORTFOLIO_PROJECTS = [
     summary: "A concise explanation of the problem and what the project does.",
     stack: ["Java", "Spring Boot", "MCP"],
     repoUrl: "https://github.com/alhad-joshi/your-repo",
-    demoUrl: "https://alhad-joshi.github.io/your-repo/",
-    architectureUrl: "https://github.com/alhad-joshi/your-repo#architecture"
+    demoUrl: "https://alhad-joshi.github.io/your-repo/"
   }
 ];
 ```
 
-Only HTTPS URLs are rendered as links. Keep the descriptions factual and avoid publishing confidential employer information.
+Only HTTPS URLs are rendered as links. Publish only work you own and are comfortable making public; do not include confidential employer information.
 
 ## Publish to GitHub Pages
 
-1. Download and extract the V7 archive.
-2. Replace the contents of the existing `alhad-joshi.github.io` repository with the contents of the extracted V7 folder. Do not create an extra nested `alhad-engineering-portfolio-v6` folder in the repository root.
-3. Commit and push the changes to the branch configured for GitHub Pages (typically `main`).
-4. Keep the repository's Pages setting pointed at the repository root.
-5. After deployment, hard-refresh the site (`Ctrl+F5` on Windows) if the previous version is cached.
+1. Extract the V9 archive.
+2. Copy the contents of the `alhad-engineering-portfolio-v9` folder into the root of the existing `alhad-joshi.github.io` repository. Do not add an extra nested folder.
+3. Commit and push to the branch configured for GitHub Pages.
+4. Keep the Pages source pointed at the repository root.
+5. Hard-refresh the deployed site (`Ctrl+F5` on Windows) if the previous version is cached.
 
 The public URL remains `https://alhad-joshi.github.io/`.
 
 ## Quality and privacy notes
 
-- Architecture diagrams are high-level, sanitised illustrations, not internal designs or security details.
-- Career dates and achievements are based on the supplied CV and the clarifications made during the portfolio discussion.
-- The one-page résumé is generated by the browser's print engine. Check the print preview before sending it to a recruiter.
+- Architecture diagrams are sanitised, high-level illustrations rather than internal system designs.
+- The public website deliberately omits the personal phone number; provide it directly to recruiters when appropriate.
+- The résumé is a general-purpose one-page profile, not tailored to one employer or vacancy. Review the browser print preview before sending it.

@@ -75,6 +75,11 @@ code { font-family: var(--mono); font-size: .88em; background: var(--surface); p
 .filter-chip:hover, .filter-reset:hover { color: var(--blue); border-color: var(--blue); }
 .filter-chip.is-selected { border-color: var(--blue); color: #002d9c; background: var(--blue-soft); font-weight: 600; }
 .filter-reset { margin-left: auto; background: transparent; border-color: transparent; text-decoration: underline; text-underline-offset: 3px; }
+
+.page-toc { display: flex; align-items: center; flex-wrap: wrap; gap: 7px 10px; margin: -10px 0 22px; padding: 0 2px; color: var(--soft); font-size: 10px; }
+.page-toc-label { color: var(--blue); font-family: var(--mono); font-size: 9px; font-weight: 600; letter-spacing: .06em; }
+.page-toc a { color: var(--muted); border-bottom: 1px solid transparent; }
+.page-toc a:hover { color: var(--blue); border-bottom-color: var(--blue); }
 .content-section { margin: 34px 0 0; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 16px; }
 .section-kicker { display: block; color: var(--blue); font-weight: 500; margin-bottom: 5px; }
@@ -215,6 +220,19 @@ code { font-family: var(--mono); font-size: .88em; background: var(--surface); p
 .dialog-head p { color: var(--muted); font-size: 11px; margin: 5px 0 0; }
 .dialog-close { width: 33px; height: 33px; flex: 0 0 auto; background: white; border: 1px solid var(--line); color: var(--ink); cursor: pointer; font-size: 23px; line-height: 1; }
 .dialog-close:hover { border-color: var(--blue); color: var(--blue); }
+.diagram-disclosure {
+  margin: 12px 20px 0;
+  padding: 11px 14px;
+  border: 1px solid #c6d6ef;
+  border-left: 4px solid var(--blue);
+  background: #edf4ff;
+  color: #24364b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.diagram-disclosure strong { color: #0f3b83; }
+.diagram-disclosure a { color: #0043ce; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.diagram-disclosure a:hover { color: #002d9c; }
 .dialog-body { padding: 16px 20px 14px; }
 .diagram-stage { width: 100%; overflow: auto; background: #fbfcfe; border: 1px solid var(--line); }
 .architecture-svg { display: block; width: 100%; min-width: 980px; height: auto; font-family: var(--font); }
@@ -323,7 +341,7 @@ code { font-family: var(--mono); font-size: .88em; background: var(--surface); p
   .architecture-svg { min-width: 980px; }
   .diagram-detail-grid { grid-template-columns: 1fr; }
   .legend-hint { margin-left: 0; }
-  .architecture-dialog > .disclaimer-note { padding: 0 12px 12px; }
+  .diagram-disclosure { margin: 10px 12px 0; padding: 10px 11px; }
 }
 
 @media print {
