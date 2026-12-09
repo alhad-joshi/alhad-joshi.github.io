@@ -301,7 +301,6 @@
   const filterables = [...document.querySelectorAll(".filterable")];
   const timelineLinks = [...document.querySelectorAll(".timeline-link")];
   const timelineCards = [...document.querySelectorAll(".career-card")];
-  const blueprintCards = [...document.querySelectorAll("[data-blueprint-card]")];
   const filterStatus = document.getElementById("filter-status");
   const dialog = document.getElementById("architecture-dialog");
   const dialogTitle = document.getElementById("dialog-title");
@@ -344,10 +343,9 @@
       link.hidden = !!(card && card.classList.contains("is-filtered-out"));
     });
     const visibleRoles = timelineCards.filter(item => !item.classList.contains("is-filtered-out")).length;
-    const visibleBlueprints = blueprintCards.filter(item => !item.classList.contains("is-filtered-out")).length;
     if (filterStatus) filterStatus.textContent = filter === "all"
-      ? `Showing all ${visibleRoles} career milestones and ${visibleBlueprints} architecture blueprints`
-      : `Showing ${visibleRoles} career milestones and ${visibleBlueprints} architecture blueprints for this strength`;
+      ? `Showing all ${visibleRoles} career milestones`
+      : `Showing ${visibleRoles} career milestones for this strength`;
     const firstVisibleLink = timelineLinks.find(link => !link.hidden);
     if (firstVisibleLink) setActiveTimeline(firstVisibleLink.dataset.jump);
   }
@@ -527,22 +525,19 @@
   }
 
   function renderIndependentProjects() {
+    const section = document.getElementById("independent-projects");
     const grid = document.getElementById("independent-project-grid");
-    if (!grid) return;
-    const projects = Array.isArray(window.PORTFOLIO_PROJECTS) ? window.PORTFOLIO_PROJECTS.slice(0, 2) : [];
-    if (projects.length) {
-      grid.innerHTML = projects.map(projectCard).join("");
+    if (!section || !grid) return;
+    const projects = Array.isArray(window.PORTFOLIO_PROJECTS)
+      ? window.PORTFOLIO_PROJECTS.filter(project => project && project.title && project.summary).slice(0, 2)
+      : [];
+    if (!projects.length) {
+      section.hidden = true;
+      grid.replaceChildren();
       return;
     }
-    grid.innerHTML = `
-      <article class="independent-project-card">
-        <div class="project-art" aria-hidden="true">AI / 01</div>
-        <div class="project-copy"><span class="project-category">INDEPENDENT AI APPLICATION</span><h3>First independent build</h3><p>A focused application with its own live demo, source repository and architecture notes.</p><span class="project-category">SPACE RESERVED · NOT YET PUBLISHED</span></div>
-      </article>
-      <article class="independent-project-card">
-        <div class="project-art" aria-hidden="true">AI / 02</div>
-        <div class="project-copy"><span class="project-category">AI / DEVELOPER TOOLING</span><h3>Second independent build</h3><p>Room for another practical application, integration or developer tool that demonstrates engineering depth beyond the CV.</p><span class="project-category">SPACE RESERVED · NOT YET PUBLISHED</span></div>
-      </article>`;
+    grid.innerHTML = projects.map(projectCard).join("");
+    section.hidden = false;
   }
   renderIndependentProjects();
 

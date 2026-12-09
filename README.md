@@ -1,10 +1,12 @@
-# Alhad Joshi — Engineering Portfolio (V6)
+# Alhad Joshi — Engineering Portfolio (V7)
 
-A rebuilt, static portfolio for GitHub Pages. V6 retains the Gemini-inspired page structure and replaces the former text-box architecture popups with connected, selectable system diagrams.
+A rebuilt, static portfolio for GitHub Pages. V7 keeps the Gemini-inspired page structure and makes the career timeline the main home for architecture context, with connected, selectable system diagrams available from each relevant milestone.
 
-## What changed in V6
+## What changed in V7
 
-- Rebuilt the page hierarchy around the reference: masthead and view switch, impact metrics, competency filters, career timeline, architecture blueprints, applied AI / platform engineering showcase, and technical matrix / executive profile.
+V7 reduces repetition while keeping all eight interactive architecture popups reachable from their corresponding career entries. It also hides the independent-builds section until there is real project content.
+
+- Simplified the page hierarchy: architecture one-line summaries and popup links now sit inside the relevant career milestones; the separate architecture gallery has been removed to avoid repeating the timeline.
 - Added a separate one-page executive résumé view with browser Print / Save as PDF.
 - Reorganised the career story into seven milestones across UBS, Credit Suisse, Citibank, Amazon, Oracle and Hewlett-Packard.
 - Kept the UBS story balanced: the AI / MCP + Nexus IQ work is prominent, with Java backend modernisation and LGTM / OpenTelemetry adoption shown as distinct engineering contributions.
@@ -16,7 +18,7 @@ A rebuilt, static portfolio for GitHub Pages. V6 retains the Gemini-inspired pag
 - Corrected the UBS NFRI assignment framing and showed the task assignment, first review, internal team review and annual management reporting lifecycle.
 - Refined the AI/MCP, LGTM, F2B and Citibank routing diagrams using the clarifications from the portfolio discussion. Unknown LBM message types and exchange names remain abstracted.
 - Kept architecture diagrams illustrative and sanitised; they do not expose employer source architecture.
-- Preserved two slots for independent AI / developer-tool projects. They are intentionally labelled as reserved until public descriptions and links are added.
+- The Independent Builds section stays hidden while the project catalogue is empty. It appears automatically once at least one real project with a title and summary is added to `projects.js`.
 - Added responsive layout, keyboard-operable controls, reduced-motion support and print styling.
 
 ## Files
@@ -62,8 +64,8 @@ Only HTTPS URLs are rendered as links. Keep the descriptions factual and avoid p
 
 ## Publish to GitHub Pages
 
-1. Download and extract the V6 archive.
-2. Replace the contents of the existing `alhad-joshi.github.io` repository with the contents of this folder. Do not create an extra nested `alhad-engineering-portfolio-v6` folder in the repository root.
+1. Download and extract the V7 archive.
+2. Replace the contents of the existing `alhad-joshi.github.io` repository with the contents of the extracted V7 folder. Do not create an extra nested `alhad-engineering-portfolio-v6` folder in the repository root.
 3. Commit and push the changes to the branch configured for GitHub Pages (typically `main`).
 4. Keep the repository's Pages setting pointed at the repository root.
 5. After deployment, hard-refresh the site (`Ctrl+F5` on Windows) if the previous version is cached.

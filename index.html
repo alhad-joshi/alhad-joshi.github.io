@@ -53,8 +53,8 @@
           <article class="metric-tile"><span class="metric-label">Global institutions</span><strong>4</strong><p>UBS, Credit Suisse, Citibank and Amazon across Switzerland and India.</p></article>
         </section>
 
-        <section class="filter-bar" aria-label="Filter career and architecture examples">
-          <div class="filter-heading"><span class="section-kicker">EXPLORE BY STRENGTH</span><strong id="filter-status" aria-live="polite">Showing all 7 career milestones and 8 architecture blueprints</strong></div>
+        <section class="filter-bar" aria-label="Filter career milestones by competency">
+          <div class="filter-heading"><span class="section-kicker">EXPLORE BY STRENGTH</span><strong id="filter-status" aria-live="polite">Showing all 7 career milestones</strong></div>
           <div class="filter-controls" role="group" aria-label="Competency filters">
             <button class="filter-chip is-selected" type="button" data-filter="all" aria-pressed="true">All</button>
             <button class="filter-chip" type="button" data-filter="java" aria-pressed="false">Java &amp; backend</button>
@@ -92,9 +92,9 @@
                 <div class="career-card-head"><div><span class="company-label">UBS AG <span>·</span> SWITZERLAND</span><h3>Senior Enterprise &amp; AI Architecture Lead / Senior Java Developer</h3></div><span class="career-period">Apr 2025 — Present</span></div>
                 <p class="career-lead">AI-assisted engineering is a key focus, alongside hands-on Java backend delivery, platform modernisation and production engineering.</p>
                 <div class="contribution-grid">
-                  <div class="contribution-item"><span class="contribution-tag tag-blue">APPLIED AI</span><strong>Custom MCP server + Sonatype Nexus IQ</strong><p>Designed and developed an MCP server integrated with Nexus IQ to automate dependency resolution and CVE patching workflows.</p><b class="result-text">90% reduction in manual vulnerability-remediation effort.</b><button class="text-action" type="button" data-blueprint="cve-agent">Explore architecture ↗</button></div>
-                  <div class="contribution-item"><span class="contribution-tag tag-grey">JAVA BACKEND</span><strong>Loan &amp; mortgage modernisation</strong><p>Hands-on Java engineering for the migration of wealth-management loan and mortgage services from legacy mainframe platforms towards in-house Spring Boot microservices on Azure, with developer-layer L3 support and root-cause analysis.</p><button class="text-action" type="button" data-blueprint="loan-platform">Explore architecture ↗</button></div>
-                  <div class="contribution-item"><span class="contribution-tag tag-green">OBSERVABILITY</span><strong>OpenTelemetry + LGTM onboarding</strong><p>Customised Ansible playbooks to make application onboarding to Loki, Grafana, Tempo and Mimir more repeatable using OpenTelemetry.</p><button class="text-action" type="button" data-blueprint="lgtm">Explore architecture ↗</button></div>
+                  <div class="contribution-item"><span class="contribution-tag tag-blue">APPLIED AI</span><strong>Custom MCP server + Sonatype Nexus IQ</strong><p>Designed and developed an MCP server integrated with Nexus IQ to automate dependency resolution and CVE patching workflows.</p><b class="result-text">90% reduction in manual vulnerability-remediation effort.</b><p class="architecture-summary"><strong>System view:</strong> Human-governed remediation combining deterministic Nexus IQ collection, agent analysis, reusable MCP capabilities and gated verification.</p><button class="text-action" type="button" data-blueprint="cve-agent">Inspect system flow ↗</button></div>
+                  <div class="contribution-item"><span class="contribution-tag tag-grey">JAVA BACKEND</span><strong>Loan &amp; mortgage modernisation</strong><p>Hands-on Java engineering for the migration of wealth-management loan and mortgage services from legacy mainframe platforms towards in-house Spring Boot microservices on Azure, with developer-layer L3 support and root-cause analysis.</p><p class="architecture-summary"><strong>System view:</strong> Cloud Gateway entry; legacy data extraction, Kafka-driven migration phases, MongoDB state and calls to modern loan/mortgage APIs.</p><button class="text-action" type="button" data-blueprint="loan-platform">View system context ↗</button></div>
+                  <div class="contribution-item"><span class="contribution-tag tag-green">OBSERVABILITY</span><strong>OpenTelemetry + LGTM onboarding</strong><p>Customised Ansible playbooks to make application onboarding to Loki, Grafana, Tempo and Mimir more repeatable using OpenTelemetry.</p><p class="architecture-summary"><strong>Signal path:</strong> Java agent instrumentation → Alloy → Mimir (metrics), Loki (logs) and Tempo (traces) → Grafana.</p><button class="text-action" type="button" data-blueprint="lgtm">View observability flow ↗</button></div>
                 </div>
                 <div class="skill-tags"><span>Java</span><span>Spring Boot</span><span>MCP</span><span>Sonatype Nexus IQ</span><span>Azure</span><span>Ansible</span><span>OpenTelemetry</span><span>LGTM</span></div>
               </article>
@@ -103,6 +103,7 @@
                 <div class="career-card-head"><div><span class="company-label">CREDIT SUISSE <span>·</span> UBS PROJECT ASSIGNMENT</span><h3>Engineering Standards Uplift — Flowable Task Platform</h3></div><span class="career-period">Apr 2024 — Apr 2025</span></div>
                 <p class="career-lead">Nominated to help an existing UBS team bring a Flowable-based Non-Financial Risk task platform up to current engineering standards.</p>
                 <ul class="compact-bullets"><li>Supported the existing team with engineering standards and current development practices.</li><li>Strengthened automated testing discipline in an established codebase.</li><li>Within eight months, raised coverage from 0% to 44% line coverage and 66% class coverage.</li></ul>
+                <p class="architecture-summary"><strong>Workflow:</strong> Task creation and assignment → individual work → review by another person → internal team review → annual management summary.</p>
                 <div class="skill-tags"><span>Flowable BPM</span><span>Java</span><span>TDD</span><span>Automated testing</span><span>Non-Financial Risk</span></div>
                 <button class="text-action" type="button" data-blueprint="flowable">Explore architecture ↗</button>
               </article>
@@ -111,7 +112,9 @@
                 <div class="career-card-head"><div><span class="company-label">CREDIT SUISSE <span>·</span> COMPLIANCE &amp; RISK</span><h3>Shared Platform Services &amp; Enterprise Audit Trail</h3></div><span class="career-period">May 2022 — Apr 2024</span></div>
                 <p class="career-lead">Built reusable capabilities for the wider Compliance &amp; Risk division so individual applications did not need to solve the same integration and regulatory concerns repeatedly.</p>
                 <ul class="compact-bullets"><li>Developed common libraries and reusable Spring Boot microservices, including <code>business-audit-trail-service</code>.</li><li>Consuming systems submit business audit-trail events through REST or Kafka. The central service retains CID encrypted and allows the owning application to retrieve it later when required.</li><li>Separately developed an archival microservice that accepts client files over REST, converts them to PDF and adapts them for the internal mainframe archival system.</li></ul>
-                <div class="action-row"><button class="text-action" type="button" data-blueprint="audit-trail">Business audit trail ↗</button><button class="text-action" type="button" data-blueprint="archival">Document archival ↗</button></div>
+                <p class="architecture-summary"><strong>Business audit trail:</strong> Shared event library → REST/Kafka submission → central service; encrypted CID can later be retrieved by the owning application.</p>
+                <p class="architecture-summary"><strong>Document archival:</strong> REST intake → nested message/document extraction → PDF conversion → mainframe-compatible archival format.</p>
+                <div class="action-row"><button class="text-action" type="button" data-blueprint="audit-trail">View audit-trail flow ↗</button><button class="text-action" type="button" data-blueprint="archival">View archival flow ↗</button></div>
                 <div class="skill-tags"><span>Spring Boot</span><span>Microservices</span><span>Compliance</span><span>CID</span><span>Document processing</span><span>Shared libraries</span></div>
               </article>
 
@@ -119,7 +122,8 @@
                 <div class="career-card-head"><div><span class="company-label">CREDIT SUISSE <span>·</span> WEALTH MANAGEMENT</span><h3>Tech Lead &amp; Engineering Manager</h3></div><span class="career-period">Jul 2018 — May 2022</span></div>
                 <p class="career-lead">Led two cross-functional Wealth Management engineering teams while remaining close to enterprise integration and platform delivery.</p>
                 <ul class="compact-bullets"><li>Managed two teams across distributed locations, including hiring, 1:1s, sprint execution, coaching and career development.</li><li>Delivered core portal microservices integrated with Temenos T24 through Kafka and REST APIs.</li><li>Developed a Front-to-Back (F2B) component to synchronise data between Credit Suisse's custom Front system and Temenos T24 as the Back system, using Temenos' Java interface.</li><li>Drove Infrastructure as Code, CI/CD and TDD adoption.</li></ul>
-                <button class="text-action" type="button" data-blueprint="f2b">Explore F2B integration ↗</button>
+                <p class="architecture-summary"><strong>Integration path:</strong> Front → Kafka → Java F2B mapping, validation, transformation and retry handling → Temenos T24 Java interface.</p>
+                <button class="text-action" type="button" data-blueprint="f2b">View F2B integration ↗</button>
                 <div class="skill-tags"><span>Team leadership</span><span>Java</span><span>Kafka</span><span>REST</span><span>Temenos T24 interface</span><span>IaC</span><span>CI/CD</span></div>
               </article>
 
@@ -127,7 +131,8 @@
                 <div class="career-card-head"><div><span class="company-label">CITIBANK <span>·</span> PUNE, INDIA</span><h3>Senior Software Engineer &amp; Technical Lead</h3></div><span class="career-period">Dec 2013 — Jul 2018</span></div>
                 <p class="career-lead">Led the local engineering team building low-latency options-routing infrastructure for investment banking.</p>
                 <ul class="compact-bullets"><li>Developed high-throughput Java components using 29West / LBM messaging and lock-free concurrency techniques.</li><li>Worked against sub-millisecond p99 latency service-level expectations and handled latency-critical L3 production support.</li></ul>
-                <button class="text-action" type="button" data-blueprint="options-routing">Explore routing architecture ↗</button>
+                <p class="architecture-summary"><strong>Routing path:</strong> Trader-entered orders → Java strategy engine → venue selection targeting best price and liquidity, supported by LBM messaging and lock-free concurrency.</p>
+                <button class="text-action" type="button" data-blueprint="options-routing">View routing architecture ↗</button>
                 <div class="skill-tags"><span>Core Java</span><span>Concurrency</span><span>29West / LBM</span><span>Low latency</span><span>L3 support</span></div>
               </article>
 
@@ -147,27 +152,9 @@
           </div>
         </section>
 
-        <section class="content-section" id="architectures">
-          <div class="section-heading">
-            <div><span class="section-kicker">02 // INTERACTIVE SYSTEM SCHEMATICS</span><h2>Production Architecture Blueprints</h2><p>Explore the engineering boundaries, responsibilities and trade-offs behind selected systems.</p></div>
-            <span class="section-aside">ILLUSTRATIVE <span>·</span> SANITISED</span>
-          </div>
-          <div class="blueprint-grid" id="blueprint-grid">
-            <article class="blueprint-card filterable" data-skills="ai java problem quality" data-blueprint-card="cve-agent"><div class="blueprint-top"><span>UBS · AI ENGINEERING</span><span class="blueprint-number">01</span></div><h3>AI-Assisted Dependency &amp; CVE Remediation</h3><p>Human-governed remediation workflow with deterministic Nexus IQ collection and reusable MCP capabilities.</p><div class="mini-flow"><span>Agent</span><i>→</i><span>MCP</span><i>→</i><span>Verify</span></div><button class="button button-primary button-small" type="button" data-blueprint="cve-agent">Explore blueprint ↗</button></article>
-            <article class="blueprint-card filterable" data-skills="java platform integration problem" data-blueprint-card="loan-platform"><div class="blueprint-top"><span>UBS · JAVA BACKEND</span><span class="blueprint-number">02</span></div><h3>Loan &amp; Mortgage Migration Component</h3><p>Cloud-gateway entry, legacy data extraction, Kafka-driven migration phases, MongoDB persistence and modern service APIs.</p><div class="mini-flow"><span>Legacy</span><i>→</i><span>Migration</span><i>→</i><span>Modern APIs</span></div><button class="button button-primary button-small" type="button" data-blueprint="loan-platform">Explore blueprint ↗</button></article>
-            <article class="blueprint-card filterable" data-skills="platform quality java" data-blueprint-card="lgtm"><div class="blueprint-top"><span>UBS · OBSERVABILITY</span><span class="blueprint-number">03</span></div><h3>OpenTelemetry &amp; LGTM Signal Flow</h3><p>Java-agent instrumentation routes Micrometer metrics, logs and traces through Alloy to the LGTM backends and Grafana.</p><div class="mini-flow"><span>Java agent</span><i>→</i><span>Alloy</span><i>→</i><span>LGTM</span></div><button class="button button-primary button-small" type="button" data-blueprint="lgtm">Explore blueprint ↗</button></article>
-            <article class="blueprint-card filterable" data-skills="integration java quality" data-blueprint-card="audit-trail"><div class="blueprint-top"><span>CREDIT SUISSE · COMPLIANCE &amp; RISK</span><span class="blueprint-number">04</span></div><h3>Central Business Audit Trail &amp; CID</h3><p>Shared event construction, REST/Kafka submission and encrypted CID retrieval by the owning application.</p><div class="mini-flow"><span>Apps</span><i>→</i><span>Common lib</span><i>→</i><span>Audit service</span></div><button class="button button-primary button-small" type="button" data-blueprint="audit-trail">Explore blueprint ↗</button></article>
-            <article class="blueprint-card filterable" data-skills="integration java platform problem" data-blueprint-card="archival"><div class="blueprint-top"><span>CREDIT SUISSE · SHARED SERVICES</span><span class="blueprint-number">05</span></div><h3>Enterprise Document Archival</h3><p>REST-facing archival microservice with nested email/document extraction, PDF conversion and mainframe-format adaptation.</p><div class="mini-flow"><span>Client files</span><i>→</i><span>PDF</span><i>→</i><span>Archive</span></div><button class="button button-primary button-small" type="button" data-blueprint="archival">Explore blueprint ↗</button></article>
-            <article class="blueprint-card filterable" data-skills="integration java platform" data-blueprint-card="f2b"><div class="blueprint-top"><span>CREDIT SUISSE · WEALTH MANAGEMENT</span><span class="blueprint-number">06</span></div><h3>Front-to-Back Temenos T24 Integration</h3><p>One-way asynchronous Kafka integration with mapping, validation, transformation and in-component retry handling.</p><div class="mini-flow"><span>Front</span><i>→</i><span>F2B</span><i>→</i><span>T24</span></div><button class="button button-primary button-small" type="button" data-blueprint="f2b">Explore blueprint ↗</button></article>
-            <article class="blueprint-card filterable" data-skills="java quality leadership problem" data-blueprint-card="flowable"><div class="blueprint-top"><span>UBS · NON-FINANCIAL RISK ASSIGNMENT</span><span class="blueprint-number">07</span></div><h3>Flowable Task Workflow &amp; Annual Reporting</h3><p>Task creation and assignment, execution, independent review and annual management reporting.</p><div class="mini-flow"><span>Assign</span><i>→</i><span>Review</span><i>→</i><span>Report</span></div><button class="button button-primary button-small" type="button" data-blueprint="flowable">Explore blueprint ↗</button></article>
-            <article class="blueprint-card filterable" data-skills="java integration quality problem" data-blueprint-card="options-routing"><div class="blueprint-top"><span>CITIBANK · INVESTMENT BANKING</span><span class="blueprint-number">08</span></div><h3>Low-Latency Options Routing Engine</h3><p>Java strategy-based routing seeks best price and liquidity across exchange destinations with lock-free concurrency and LBM messaging.</p><div class="mini-flow"><span>Trader</span><i>→</i><span>Strategy</span><i>→</i><span>Exchanges</span></div><button class="button button-primary button-small" type="button" data-blueprint="options-routing">Explore blueprint ↗</button></article>
-          </div>
-          <p class="disclaimer-note">These are high-level, sanitised illustrations based on the responsibilities described. They are not employer source diagrams, network designs, internal data models or implementation disclosures.</p>
-        </section>
-
         <section class="content-section" id="showcase">
           <div class="section-heading">
-            <div><span class="section-kicker">03 // APPLIED AI &amp; ENGINEERING LEVERAGE</span><h2>Applied AI &amp; Platform Engineering</h2><p>Where AI, backend engineering and automation translate into practical engineering outcomes.</p></div>
+            <div><span class="section-kicker">02 // SELECTED ENGINEERING HIGHLIGHTS</span><h2>Selected Engineering Highlights</h2><p>A closer look at selected work where AI, backend delivery and platform automation produced practical outcomes.</p></div>
             <span class="section-aside">PRODUCTION WORK <span>·</span> UBS</span>
           </div>
           <div class="showcase-layout">
@@ -186,17 +173,13 @@
           </div>
         </section>
 
-        <section class="content-section independent-section" id="independent-projects">
+        <section class="content-section independent-section" id="independent-projects" hidden>
           <div class="section-heading"><div><span class="section-kicker">INDEPENDENT BUILDS</span><h2>Beyond the day job</h2><p>A dedicated space for independently built applications, developer tools and experiments—with live demos, source and architecture notes.</p></div><span class="section-aside">2 PROJECT SLOTS</span></div>
-          <div class="independent-project-grid" id="independent-project-grid" aria-live="polite">
-            <article class="independent-project-card"><div class="project-art" aria-hidden="true">AI / 01</div><div class="project-copy"><span class="project-category">INDEPENDENT AI APPLICATION</span><h3>First independent build</h3><p>A focused application with its own live demo, source repository and architecture notes.</p><span class="project-category">SPACE RESERVED · NOT YET PUBLISHED</span></div></article>
-            <article class="independent-project-card"><div class="project-art" aria-hidden="true">AI / 02</div><div class="project-copy"><span class="project-category">AI / DEVELOPER TOOLING</span><h3>Second independent build</h3><p>Room for another practical application, integration or developer tool that demonstrates engineering depth beyond the CV.</p><span class="project-category">SPACE RESERVED · NOT YET PUBLISHED</span></div></article>
-          </div>
-          <p class="project-lab-note">The reserved cards are not published projects. Add a project in <code>projects.js</code> when its description and public links are ready; the cards populate automatically.</p>
+          <div class="independent-project-grid" id="independent-project-grid" aria-live="polite"></div>
         </section>
 
         <section class="content-section" id="profile">
-          <div class="section-heading"><div><span class="section-kicker">04 // CAPABILITIES &amp; CREDENTIALS</span><h2>Technical Matrix &amp; Executive Profile</h2><p>Skills grounded in the work above—not a keyword dump.</p></div><span class="section-aside">ENGINEERING <span>·</span> LEADERSHIP <span>·</span> DELIVERY</span></div>
+          <div class="section-heading"><div><span class="section-kicker">03 // CAPABILITIES &amp; CREDENTIALS</span><h2>Technical Matrix &amp; Executive Profile</h2><p>Skills grounded in the work above—not a keyword dump.</p></div><span class="section-aside">ENGINEERING <span>·</span> LEADERSHIP <span>·</span> DELIVERY</span></div>
           <div class="profile-layout">
             <div class="technology-matrix">
               <div class="matrix-heading"><span>DOMAIN</span><span>PRODUCTION TECHNOLOGIES &amp; PRACTICES</span></div>
