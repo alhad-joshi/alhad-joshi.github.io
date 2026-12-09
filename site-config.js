@@ -6,6 +6,6 @@
 window.PORTFOLIO_CONFIG = {
   email: "ajoshi.coep@gmail.com",
   linkedinUrl: "https://www.linkedin.com/in/alhadjoshi",
-  githubUrl: "",
+  githubUrl: "https://github.com/alhad-joshi",
   resumePath: ""
 };

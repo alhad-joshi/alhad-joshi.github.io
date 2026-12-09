@@ -28,6 +28,7 @@
         <a href="#skills">Capabilities</a>
         <a href="#education">Background</a>
         <a href="#approach">Approach</a>
+        <button class="nav-executive" id="executiveToggle" type="button" aria-expanded="false">1-page executive CV</button>
         <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
@@ -86,31 +87,34 @@
           <p>Choose a chapter to see the kind of problems I worked on, how I approached them and the systems behind the work.</p>
         </div>
         <div class="experience-grid">
-          <button class="experience-card exp-ubs" data-experience="ubs" type="button">
-            <span class="card-index">01 / CURRENT EXPERIENCE</span>
+          <button class="experience-card exp-ubs" data-experience="ubs" data-capabilities="problem architecture java reliability mcp" type="button">
+            <span class="card-index">01 / AI ENGINEERING & PLATFORM WORK</span>
             <span class="company-lockup"><span class="company-symbol ubs-symbol">U</span><span><strong>UBS</strong><small>Apr 2025 – Present · Switzerland</small></span></span>
             <span class="role-title">Senior Enterprise & AI Architecture Lead <span class="role-break">/ Senior Java Developer</span></span>
-            <span class="card-description">Custom MCP server and Nexus IQ integration, Spring Boot microservices modernisation, and OpenTelemetry-powered LGTM observability.</span>
-            <span class="tag-row"><span>Java</span><span>MCP</span><span>Spring Boot</span><span>OpenTelemetry</span></span>
+            <span class="card-description">AI-assisted dependency remediation leads the story, alongside Java backend work on Spring Boot microservices and automated OpenTelemetry / LGTM adoption.</span>
+            <span class="project-highlight"><strong>90% less manual effort</strong><small>UBS · dependency and CVE remediation</small></span>
+            <span class="tag-row"><span>Java</span><span>MCP</span><span>Spring Boot</span><span>OpenTelemetry</span><span>LGTM</span></span>
             <span class="card-cta">Explore this experience <b aria-hidden="true">↗</b></span>
           </button>
-          <button class="experience-card exp-cs" data-experience="creditsuisse" type="button">
-            <span class="card-index">02 / ENGINEERING LEADERSHIP</span>
+          <button class="experience-card exp-cs" data-experience="creditsuisse" data-capabilities="problem architecture java distributed reliability quality leadership" type="button">
+            <span class="card-index">02 / ENTERPRISE INTEGRATION & SHARED PLATFORMS</span>
             <span class="company-lockup"><span class="company-symbol cs-symbol">CS</span><span><strong>Credit Suisse</strong><small>Jul 2018 – Apr 2025 · Switzerland & India</small></span></span>
             <span class="role-title">Tech Lead & Engineering Manager</span>
-            <span class="card-description">Managed two engineering teams and led work across Flowable BPM quality, audit trails and Temenos T24 integration.</span>
-            <span class="tag-row"><span>Leadership</span><span>Flowable</span><span>Kafka</span><span>REST</span></span>
+            <span class="card-description">Built a Front-to-Back Temenos integration and shared Compliance & Risk services, including business-audit-trail-service, while leading two engineering teams.</span>
+            <span class="project-highlight"><strong>Shared platform engineering</strong><small>F2B integration · business audit · CID / archival</small></span>
+            <span class="tag-row"><span>Java</span><span>Temenos T24</span><span>Microservices</span><span>CID</span><span>Leadership</span></span>
             <span class="card-cta">Explore this experience <b aria-hidden="true">↗</b></span>
           </button>
-          <button class="experience-card exp-citi" data-experience="citi" type="button">
+          <button class="experience-card exp-citi" data-experience="citi" data-capabilities="problem java distributed leadership" type="button">
             <span class="card-index">03 / PERFORMANCE ENGINEERING</span>
             <span class="company-lockup"><span class="company-symbol citi-symbol">C</span><span><strong>Citibank</strong><small>Dec 2013 – Jul 2018 · Pune</small></span></span>
             <span class="role-title">Senior Software Engineer <span class="role-break">& Technical Lead</span></span>
-            <span class="card-description">Led a team building low-latency options-routing infrastructure using 29West/LBM messaging and lock-free Java concurrency.</span>
+            <span class="card-description">Led local engineering on options-routing infrastructure using 29West/LBM messaging and lock-free Java concurrency.</span>
+            <span class="project-highlight"><strong>p99 target below 1 ms</strong><small>Citibank · options-routing infrastructure</small></span>
             <span class="tag-row"><span>Java</span><span>29West / LBM</span><span>Concurrency</span></span>
             <span class="card-cta">Explore this experience <b aria-hidden="true">↗</b></span>
           </button>
-          <button class="experience-card exp-amazon" data-experience="amazon" type="button">
+          <button class="experience-card exp-amazon" data-experience="amazon" data-capabilities="problem java architecture" type="button">
             <span class="card-index">04 / DATA & RETAIL PLATFORMS</span>
             <span class="company-lockup"><span class="company-symbol amazon-symbol">a</span><span><strong>Amazon</strong><small>Jun 2011 – Dec 2013 · Pune</small></span></span>
             <span class="role-title">Software Engineer</span>
@@ -118,7 +122,7 @@
             <span class="tag-row"><span>Data pipelines</span><span>Catalog</span><span>Onboarding</span></span>
             <span class="card-cta">Explore this experience <b aria-hidden="true">↗</b></span>
           </button>
-          <button class="experience-card exp-early" data-experience="oracle" type="button">
+          <button class="experience-card exp-early" data-experience="oracle" data-capabilities="problem java architecture" type="button">
             <span class="card-index">05 / ENTERPRISE APPLICATIONS</span>
             <span class="company-lockup"><span class="company-symbol oracle-symbol">O</span><span><strong>Oracle</strong><small>2010 – 2011 · India</small></span></span>
             <span class="role-title">Software Engineer</span>
@@ -126,7 +130,7 @@
             <span class="tag-row"><span>Siebel CRM</span><span>Enterprise software</span></span>
             <span class="card-cta">Explore this experience <b aria-hidden="true">↗</b></span>
           </button>
-          <button class="experience-card exp-early" data-experience="hp" type="button">
+          <button class="experience-card exp-early" data-experience="hp" data-capabilities="problem java reliability" type="button">
             <span class="card-index">06 / SYSTEMS DIAGNOSTICS</span>
             <span class="company-lockup"><span class="company-symbol hp-symbol">H</span><span><strong>Hewlett-Packard</strong><small>2008 – 2010 · India</small></span></span>
             <span class="role-title">Software Engineer</span>
@@ -180,37 +184,75 @@
 
       <section class="content-section capabilities-section" id="skills">
         <div class="section-heading">
-          <div><div class="eyebrow"><span class="eyebrow-line"></span> CAPABILITIES</div><h2>A toolkit, applied with intent.</h2></div>
-          <p>Technologies are useful when they solve a real problem. Select a capability to see where it connects to my experience.</p>
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> CAPABILITIES</div><h2>How I solve engineering problems.</h2></div>
+          <p>Technical skills matter. So do problem framing, systems thinking, ownership and the ability to help teams deliver. Select a strength to see the projects where it has been applied.</p>
         </div>
-        <div class="skill-filter" role="group" aria-label="Filter capabilities">
-          <button class="filter-chip is-active" data-filter="all" type="button">All capabilities</button>
-          <button class="filter-chip" data-filter="backend" type="button">Backend</button>
-          <button class="filter-chip" data-filter="distributed" type="button">Distributed systems</button>
-          <button class="filter-chip" data-filter="platform" type="button">Cloud & platform</button>
-          <button class="filter-chip" data-filter="ai" type="button">AI & integration</button>
-          <button class="filter-chip" data-filter="leadership" type="button">Leadership</button>
+        <div class="skill-filter" role="group" aria-label="Filter by capability or technical skill">
+          <button class="filter-chip is-active" data-skill="all" type="button" aria-pressed="true">All strengths</button>
+          <button class="filter-chip" data-skill="problem" type="button" aria-pressed="false">Problem solving</button>
+          <button class="filter-chip" data-skill="architecture" type="button" aria-pressed="false">Architecture & integration</button>
+          <button class="filter-chip" data-skill="java" type="button" aria-pressed="false">Java / Spring Boot</button>
+          <button class="filter-chip" data-skill="distributed" type="button" aria-pressed="false">Kafka / messaging</button>
+          <button class="filter-chip" data-skill="reliability" type="button" aria-pressed="false">Reliability / observability</button>
+          <button class="filter-chip" data-skill="mcp" type="button" aria-pressed="false">AI / MCP</button>
+          <button class="filter-chip" data-skill="quality" type="button" aria-pressed="false">Quality / TDD</button>
+          <button class="filter-chip" data-skill="leadership" type="button" aria-pressed="false">Leadership</button>
         </div>
+        <p class="skill-filter-status" id="skillFilterStatus" aria-live="polite">Showing all six strengths and the career examples connected to them.</p>
         <div class="capability-grid" id="capabilityGrid">
-          <article class="capability-card" data-category="backend"><span class="capability-number">01</span><div class="capability-icon">{ }</div><h3>Backend engineering</h3><p>Designing and developing Java services and APIs across enterprise and banking platforms.</p><div class="tech-list">Java · Spring Boot · Micronaut · REST APIs · PostgreSQL · Gradle</div><div class="related">CONNECTED EXPERIENCE <button data-open="ubs">UBS</button><button data-open="creditsuisse">Credit Suisse</button><button data-open="citi">Citibank</button></div></article>
-          <article class="capability-card" data-category="distributed"><span class="capability-number">02</span><div class="capability-icon">⇄</div><h3>Distributed systems & messaging</h3><p>Connecting services and platforms through asynchronous messaging, APIs and integration patterns.</p><div class="tech-list">Kafka · 29West / LBM · REST · Microservices · Flowable</div><div class="related">CONNECTED EXPERIENCE <button data-open="creditsuisse">Credit Suisse</button><button data-open="citi">Citibank</button></div></article>
-          <article class="capability-card" data-category="platform"><span class="capability-number">03</span><div class="capability-icon">⌁</div><h3>Cloud, platform & observability</h3><p>Modernising platforms and improving production visibility through instrumentation and automation.</p><div class="tech-list">OpenTelemetry · Loki · Grafana · Tempo · Mimir · AWS · Azure Fundamentals</div><div class="related">CONNECTED EXPERIENCE <button data-open="ubs">UBS</button></div></article>
-          <article class="capability-card" data-category="ai"><span class="capability-number">04</span><div class="capability-icon">⌘</div><h3>AI & engineering integration</h3><p>Building practical AI integration points that connect assistants with useful engineering capabilities.</p><div class="tech-list">Model Context Protocol (MCP) · Sonatype Nexus IQ · API design</div><div class="related">CONNECTED EXPERIENCE <button data-open="ubs">UBS</button></div></article>
-          <article class="capability-card" data-category="leadership"><span class="capability-number">05</span><div class="capability-icon">◎</div><h3>Technical leadership</h3><p>Leading distributed teams through clear priorities, coaching, hiring and career development.</p><div class="tech-list">Team leadership · 1-on-1s · Hiring · Sprint execution · Mentoring</div><div class="related">CONNECTED EXPERIENCE <button data-open="creditsuisse">Credit Suisse</button><button data-open="citi">Citibank</button></div></article>
-          <article class="capability-card" data-category="backend"><span class="capability-number">06</span><div class="capability-icon">✓</div><h3>Engineering quality</h3><p>Raising confidence in change through technical governance, automated testing and quality practices.</p><div class="tech-list">Test automation · Quality governance · CI/CD · TDD</div><div class="related">CONNECTED EXPERIENCE <button data-open="creditsuisse">Credit Suisse</button><button data-open="ubs">UBS</button></div></article>
+          <article class="capability-card" data-skills="problem architecture reliability">
+            <span class="capability-number">01</span><div class="capability-icon">◎</div>
+            <h3>Problem solving & systems thinking</h3>
+            <p>Break complex business and technical problems into clear constraints, practical options and solutions that work across system boundaries.</p>
+            <div class="tech-list">Problem framing · Root-cause analysis · Trade-offs · End-to-end ownership</div>
+            <div class="related">PROJECT EVIDENCE <button data-open="ubs" data-project="0">UBS · AI remediation</button><button data-open="creditsuisse" data-project="0">Credit Suisse · F2B</button><button data-open="citi" data-project="0">Citibank · options routing</button></div>
+          </article>
+          <article class="capability-card" data-skills="architecture distributed java">
+            <span class="capability-number">02</span><div class="capability-icon">⌘</div>
+            <h3>Architecture & enterprise integration</h3>
+            <p>Design integration boundaries and reusable capabilities that let applications work with core platforms and shared enterprise services.</p>
+            <div class="tech-list">Temenos Java interface · F2B · Shared microservices · CID · REST · Kafka</div>
+            <div class="related">PROJECT EVIDENCE <button data-open="creditsuisse" data-project="0">Credit Suisse · F2B</button><button data-open="creditsuisse" data-project="1">Credit Suisse · shared services</button><button data-open="ubs" data-project="0">UBS · MCP integration</button></div>
+          </article>
+          <article class="capability-card" data-skills="java distributed">
+            <span class="capability-number">03</span><div class="capability-icon">{ }</div>
+            <h3>Backend & distributed systems</h3>
+            <p>Build Java services and integration components, from enterprise microservices to event-driven and latency-sensitive systems.</p>
+            <div class="tech-list">Java · Spring Boot · Micronaut · Kafka · REST · 29West / LBM · Flowable</div>
+            <div class="related">PROJECT EVIDENCE <button data-open="ubs" data-project="1">UBS · loan platform</button><button data-open="creditsuisse" data-project="0">Credit Suisse · F2B</button><button data-open="citi" data-project="0">Citibank · routing engine</button></div>
+          </article>
+          <article class="capability-card" data-skills="reliability quality architecture">
+            <span class="capability-number">04</span><div class="capability-icon">✓</div>
+            <h3>Reliability, security & engineering quality</h3>
+            <p>Make systems easier to operate and safer to change through observability, vulnerability remediation, testing and production support.</p>
+            <div class="tech-list">OpenTelemetry · LGTM · Nexus IQ · CVE remediation · Ansible · TDD · CI/CD</div>
+            <div class="related">PROJECT EVIDENCE <button data-open="ubs" data-project="2">UBS · LGTM adoption</button><button data-open="creditsuisse" data-project="2">Credit Suisse · testing</button><button data-open="ubs" data-project="0">UBS · security automation</button></div>
+          </article>
+          <article class="capability-card" data-skills="mcp problem architecture">
+            <span class="capability-number">05</span><div class="capability-icon">✳</div>
+            <h3>Applied AI & engineering automation</h3>
+            <p>Use AI where it creates practical engineering value, with explicit integrations and automation around real development workflows.</p>
+            <div class="tech-list">Model Context Protocol · Custom MCP server · Sonatype Nexus IQ · API integration</div>
+            <div class="related">PROJECT EVIDENCE <button data-open="ubs" data-project="0">UBS · AI-assisted remediation</button></div>
+          </article>
+          <article class="capability-card" data-skills="leadership problem quality">
+            <span class="capability-number">06</span><div class="capability-icon">↗</div>
+            <h3>Technical leadership & team development</h3>
+            <p>Create clarity and momentum through coaching, hiring, technical guidance and delivery practices that help engineers do their best work.</p>
+            <div class="tech-list">Two cross-functional teams · Distributed collaboration · Hiring · 1-on-1s · Mentoring · Sprint execution · Career development</div>
+            <div class="related">CAREER EVIDENCE <button data-open="creditsuisse" data-tab="overview">Credit Suisse · team leadership</button><button data-open="citi" data-tab="overview">Citibank · technical leadership</button></div>
+          </article>
         </div>
-        <p class="filter-empty" id="filterEmpty" hidden>No capability cards match this filter.</p>
       </section>
 
       <section class="impact-section" id="impact">
-        <div class="impact-heading"><div class="eyebrow"><span class="eyebrow-line"></span> SELECTED IMPACT</div><h2>Progress you can point to.</h2><p>A few concrete examples of the engineering work behind the job titles.</p></div>
-        <div class="impact-grid impact-grid-four">
-          <div class="impact-card"><span class="impact-kicker">VULNERABILITY MANAGEMENT · UBS</span><strong>90<span>%</span></strong><p>Reduction in manual vulnerability-management effort after integrating a custom MCP server with Sonatype Nexus IQ.</p><small>Dependency resolution & CVE patching</small></div>
-          <div class="impact-card"><span class="impact-kicker">TEST QUALITY · CREDIT SUISSE</span><strong>0 → 66<span>%</span></strong><p>Test coverage on the Flowable BPM Non-Financial Risk platform through automated testing governance.</p><small>CV reports release defects eliminated</small></div>
-          <div class="impact-card"><span class="impact-kicker">ENGINEERING LEADERSHIP · CREDIT SUISSE</span><strong>2</strong><p>Cross-functional engineering teams managed across distributed locations.</p><small>Hiring · coaching · sprint execution</small></div>
-          <div class="impact-card"><span class="impact-kicker">LOW-LATENCY SYSTEMS · CITIBANK</span><strong>&lt;1<span> ms</span></strong><p>Sub-millisecond p99 service-level target for options-routing infrastructure.</p><small>29West/LBM · lock-free Java concurrency</small></div>
+        <div class="impact-heading"><div class="eyebrow"><span class="eyebrow-line"></span> ENGINEERING WORK</div><h2>Different problems. Connected thinking.</h2><p>Across roles, the recurring thread has been making complex systems easier to integrate, operate and evolve.</p></div>
+        <div class="impact-grid impact-grid-four work-themes-grid">
+          <button class="work-theme-card" type="button" data-open="ubs" data-project="0"><span class="impact-kicker">UBS · AI ENGINEERING</span><strong>Automate the hard parts.</strong><p>Custom MCP integration for dependency resolution and vulnerability-remediation workflows.</p><small>Explore AI-assisted engineering ↗</small></button>
+          <button class="work-theme-card" type="button" data-open="creditsuisse" data-project="0"><span class="impact-kicker">CREDIT SUISSE · INTEGRATION</span><strong>Connect systems safely.</strong><p>Front-to-Back integration between a custom banking system and Temenos T24.</p><small>Explore F2B integration ↗</small></button>
+          <button class="work-theme-card" type="button" data-open="creditsuisse" data-project="1"><span class="impact-kicker">CREDIT SUISSE · PLATFORM</span><strong>Build once. Reuse across teams.</strong><p>Common libraries and shared Compliance & Risk services for business audit, CID and archival capabilities.</p><small>Explore shared services ↗</small></button>
+          <button class="work-theme-card" type="button" data-open="citi" data-project="0"><span class="impact-kicker">CITIBANK · PERFORMANCE</span><strong>Respect every microsecond.</strong><p>Options-routing infrastructure using 29West/LBM messaging and lock-free Java concurrency.</p><small>Explore performance engineering ↗</small></button>
         </div>
-        <p class="section-note">Outcomes and performance targets are quoted from the supplied CV. The 90% and 0% → 66% figures refer to different projects and contexts.</p>
       </section>
 
       <section class="content-section background-section" id="education">
@@ -229,6 +271,7 @@
           <article><span>02</span><div><h3>Design for change, not for a perfect future.</h3><p>Prefer clear contracts, small decisions and systems that can evolve safely.</p></div><b>↗</b></article>
           <article><span>03</span><div><h3>Build operability into the work.</h3><p>Testing, observability and automation are part of engineering — not finishing touches.</p></div><b>↗</b></article>
           <article><span>04</span><div><h3>Help people do their best work.</h3><p>Good leadership creates clarity, trust and room for engineers to grow.</p></div><b>↗</b></article>
+          <article><span>05</span><div><h3>Adapt the approach to the problem, not the industry label.</h3><p>I've worked across banking platforms, investment routing, enterprise applications and global retail systems.</p></div><b>↗</b></article>
         </div>
       </section>
 
@@ -242,6 +285,38 @@
           <a class="button button-outline linkedin-link" href="" target="_blank" rel="noopener noreferrer" hidden>Connect on LinkedIn <span aria-hidden="true">↗</span></a>
           <span class="contact-setup" id="contactSetup">Contact links can be added in <code>site-config.js</code>.</span>
         </div>
+      </section>
+
+      <section class="executive-view" id="executiveView" hidden aria-label="One-page executive CV">
+        <div class="executive-toolbar">
+          <div><span class="background-kicker">EXECUTIVE VIEW</span><p>A concise, printable overview of experience, capabilities and selected work.</p></div>
+          <div class="executive-actions"><button class="button button-outline" type="button" data-return-portfolio>← Interactive portfolio</button><button class="button button-primary" type="button" id="printExecutiveView">Print / Save as PDF ↗</button></div>
+        </div>
+        <article class="executive-sheet">
+          <header class="exec-header">
+            <div><div class="exec-kicker">SOFTWARE ENGINEERING · ARCHITECTURE · TECHNICAL LEADERSHIP</div><h1>Alhad Joshi</h1><p>Hands-on engineering leader · Java & distributed systems · Applied AI</p></div>
+            <div class="exec-contact"><span>Lausanne / Morges, Switzerland</span><span>ajoshi.coep@gmail.com</span><span>linkedin.com/in/alhadjoshi</span></div>
+          </header>
+          <section class="exec-summary"><h2>Profile</h2><p>Software engineer and technical leader with 17+ years of experience building and modernising business-critical systems across banking, investment technology, enterprise software and global retail. Combines hands-on Java backend engineering with systems thinking, enterprise integration, platform reliability, practical AI automation and engineering team leadership.</p></section>
+          <div class="exec-columns">
+            <section class="exec-experience"><h2>Professional experience</h2>
+              <article><div class="exec-role"><strong>UBS</strong><span>Apr 2025 – Present · Switzerland</span></div><div class="exec-subtitle">AI engineering · Java backend · observability</div><ul><li>Designed and developed a custom MCP server integrated with Sonatype Nexus IQ for dependency resolution and CVE patching, reducing manual remediation effort by 90%.</li><li>Contributed to Java backend modernisation of wealth management loan and mortgage services using Spring Boot microservices on Azure, including L3 support and root-cause analysis.</li><li>Automated OpenTelemetry onboarding to the open-source LGTM stack through customised Ansible playbooks.</li></ul></article>
+              <article><div class="exec-role"><strong>Credit Suisse</strong><span>Jul 2018 – Apr 2025 · Switzerland & India</span></div><div class="exec-subtitle">Tech Lead & Engineering Manager</div><ul><li>Developed an F2B component synchronising Credit Suisse's custom Front system with Temenos T24 through Temenos' Java interface.</li><li>Developed common libraries and reusable Compliance & Risk microservices, including business-audit-trail-service, supporting shared CID and archival capabilities.</li><li>Managed two cross-functional teams. On a Flowable BPM Non-Financial Risk platform, improved test coverage to 66% class and 44% line within eight months.</li></ul></article>
+              <article><div class="exec-role"><strong>Citibank</strong><span>Dec 2013 – Jul 2018 · Pune</span></div><div class="exec-subtitle">Senior Software Engineer & Technical Lead</div><ul><li>Led local engineering work on low-latency options-routing infrastructure using 29West/LBM messaging and lock-free Java concurrency, with a sub-millisecond p99 target.</li></ul></article>
+              <article><div class="exec-role"><strong>Amazon</strong><span>Jun 2011 – Dec 2013 · Pune</span></div><div class="exec-subtitle">Software Engineer</div><ul><li>Built automated retail catalog-ingestion pipelines and scalable services supporting merchant onboarding and global marketplace expansion.</li></ul></article>
+              <article><div class="exec-role"><strong>Oracle</strong><span>2010 – 2011 · India</span></div><div class="exec-subtitle">Software Engineer</div><ul><li>Developed Siebel CRM ADM modules.</li></ul></article>
+              <article><div class="exec-role"><strong>Hewlett-Packard</strong><span>2008 – 2010 · India</span></div><div class="exec-subtitle">Software Engineer</div><ul><li>Worked on Database Smart Plugins and migration of diagnostic engines to Java.</li></ul></article>
+            </section>
+            <aside class="exec-sidebar">
+              <section><h2>Core capabilities</h2><ul class="exec-compact-list"><li>Problem solving & systems thinking</li><li>Architecture & enterprise integration</li><li>Java backend & distributed systems</li><li>Reliability, security & quality</li><li>Applied AI & engineering automation</li><li>Technical leadership & team development</li></ul></section>
+              <section><h2>Technology</h2><p>Java (6–25) · Spring Boot · Micronaut · REST · Kafka · Flowable BPM · 29West/LBM · MCP · Sonatype Nexus IQ · Azure · AWS · OpenTelemetry · LGTM · Ansible · CI/CD · TDD</p></section>
+              <section><h2>Education</h2><p><strong>B.Tech, Information Technology</strong><br>College of Engineering, Pune (COEP), India · 2004–2008</p></section>
+              <section><h2>Certification</h2><p>Microsoft Certified: Azure Fundamentals</p></section>
+              <section><h2>Languages</h2><p>English — Fluent<br>French — DELF B1 certified<br>Marathi — Native<br>Hindi — Fluent</p></section>
+            </aside>
+          </div>
+          <footer class="exec-footer"><span>ALHAD JOSHI · ENGINEERING PORTFOLIO</span><span>© 2026</span></footer>
+        </article>
       </section>
     </main>
 

@@ -6,11 +6,16 @@ A responsive, static portfolio built with plain HTML, CSS and JavaScript. It is 
 
 - A career story covering UBS, Credit Suisse, Citibank, Amazon, Oracle and Hewlett-Packard as separate experience chapters.
 - Clickable experience cards with overview, architecture and contribution/impact tabs.
-- High-level illustrative architecture diagrams for MCP/Nexus IQ, OpenTelemetry/LGTM, Flowable BPM, audit trails, Temenos T24, options routing, catalog ingestion and early enterprise systems.
+- Interactive SVG architecture diagrams with selectable components and a contextual inspector.
+- Updated UBS case studies covering custom MCP/Nexus IQ security automation, Java/Spring Boot loan-platform modernisation, and OpenTelemetry/LGTM adoption.
+- Updated Credit Suisse case studies covering Front-to-Back integration with Temenos T24 through its Java interface, shared Compliance & Risk services including business-audit-trail-service, and the separate Flowable BPM testing transformation.
+- High-level illustrative diagrams for the other roles: Citibank options routing, Amazon catalog ingestion, Oracle enterprise CRM and HP diagnostics.
 - A dedicated **Independent Builds** gallery reserved for public AI projects and developer tools.
 - A separate `projects.js` catalogue so new projects can be added without editing the main page layout.
-- Capability filters that connect skills to career experience.
-- Selected impact metrics, education, certification and language sections.
+- Capability filters covering problem solving, architecture, Java/Spring Boot, messaging, reliability, AI/MCP, quality and leadership. Selecting a capability highlights relevant career chapters; evidence links open the corresponding project.
+- Project-specific outcomes, kept with the projects they belong to rather than presented as career-wide metrics.
+- A one-page executive CV view with Print / Save as PDF.
+- Education, certification and language sections.
 - Responsive layouts, keyboard-friendly controls and reduced-motion support.
 
 ## Run locally
@@ -29,7 +34,7 @@ Edit `site-config.js`:
 
 - `email`: currently set to the email address from the supplied CV.
 - `linkedinUrl`: currently set to the LinkedIn profile from the supplied CV.
-- `githubUrl`: add your GitHub profile URL when ready; leave blank to hide the GitHub link.
+- `githubUrl`: currently points to the GitHub profile associated with the published `alhad-joshi.github.io` address; change it if needed.
 - `resumePath`: optional; add a general-purpose PDF résumé under `assets/` and set its relative path, e.g. `assets/alhad-joshi-resume.pdf`.
 
 The phone number and residence-permit details from the CV are intentionally not published. Review the contact links before making the repository public.
@@ -74,19 +79,19 @@ Use GitHub Pages for a static front end or documentation site. If an AI project 
 
 A good public project page should contain: the user problem, a short demo, architecture diagram, key engineering decisions, security/privacy notes, setup steps, and what you personally built.
 
-## Publish this portfolio with GitHub Pages
+## Update the live GitHub Pages site
 
-1. Sign in to GitHub. For the cleanest personal URL, use the account-level repository named exactly `<YOUR-GITHUB-USERNAME>.github.io`. GitHub allows one user site per account; if you already have that repository for another site, reuse it or create `alhad-engineering-portfolio` as a project-site repository instead.
-2. On your computer, extract the downloaded portfolio ZIP.
-3. Open the extracted `alhad-engineering-portfolio` folder. Select **all the contents inside it** — `index.html`, `styles.css`, `script.js`, `projects.js`, `site-config.js`, `assets/`, `README.md`, and `.nojekyll` — not the outer folder itself.
-4. In the new GitHub repository, choose **Add file → Upload files** and drag those contents into the repository root. Commit the upload to the `main` branch.
-5. In the repository, open **Settings → Pages**.
-6. Under **Build and deployment**, choose **Deploy from a branch**. Select branch `main` and folder `/(root)`, then save.
-7. GitHub will show the published URL after deployment. The account-level repository publishes at `https://YOUR-GITHUB-USERNAME.github.io/`. A project repository named `alhad-engineering-portfolio` publishes at `https://YOUR-GITHUB-USERNAME.github.io/alhad-engineering-portfolio/`.
+The published address is `https://alhad-joshi.github.io`. Assuming it is using the standard account-level GitHub Pages repository `alhad-joshi.github.io`, update that existing repository rather than creating another personal-site repository.
 
-To update the site later, edit the relevant file locally, then upload/commit the changed file to the same repository. GitHub Pages republishes after the commit. You can also use Git from the command line or GitHub Desktop instead of the browser uploader.
+1. Download and extract the ZIP.
+2. Open the extracted `alhad-engineering-portfolio` folder.
+3. Upload the **contents inside the folder** — `index.html`, `styles.css`, `script.js`, `projects.js`, `site-config.js`, `assets/`, `README.md` and `.nojekyll` — to the root of the existing `alhad-joshi.github.io` repository.
+4. Choose **Commit changes** on the `main` branch.
+5. Keep the existing **Settings → Pages** configuration (normally `main` and `/(root)`). GitHub Pages will publish the update to the same URL after the commit.
 
-For the special account-level URL `https://YOUR-GITHUB-USERNAME.github.io/`, the repository must be named exactly `YOUR-GITHUB-USERNAME.github.io`. You can still host each AI project from its own repository; when Pages is enabled for those repositories, each gets a project URL under the same `github.io` domain.
+You do not need to create a new repository or change the public URL. For future updates, upload only the changed files or use Git/GitHub Desktop.
+
+Keep each independent AI application in its own repository. A project repository with Pages enabled can publish at `https://alhad-joshi.github.io/REPOSITORY-NAME/`, while the personal portfolio remains at `https://alhad-joshi.github.io/`.
 
 ## Accuracy and confidentiality notes
 
@@ -94,14 +99,14 @@ For the special account-level URL `https://YOUR-GITHUB-USERNAME.github.io/`, the
 - The career timeline begins in June 2008. The supplied CV states 17+ years, which is the figure used on the website.
 - Individual experience role titles and dates follow the supplied CV. Please confirm they match your official employment records before publication.
 - All employer-project diagrams are simplified, high-level illustrations based on the CV descriptions. They do not depict actual employer networks, internal endpoints, data models or proprietary implementations.
-- Impact figures retain their context: 90% lower manual vulnerability-management effort at UBS; test coverage from 0% to 66% on the Credit Suisse Flowable BPM Non-Financial Risk platform; two teams managed; and a sub-millisecond p99 service-level target for the Citibank options-routing infrastructure. Verify the exact wording and substantiation before public use.
+- Project-level outcomes remain attached to their relevant work: 90% lower manual vulnerability-remediation effort is shown within the UBS MCP/Nexus IQ case study; 0% to 66% class coverage and 44% line coverage within eight months are shown within the Credit Suisse Flowable BPM case study; two teams led is a leadership fact; and the sub-millisecond p99 target belongs to the Citibank options-routing case study. These are not presented as general career-wide performance metrics.
 - The site is static. It does not collect form submissions, run analytics or store visitor information.
 
 ## Files
 
 - `index.html` — page structure and content
 - `styles.css` — visual design and responsive styles
-- `script.js` — experience dialogs, diagrams, project-card rendering and filters
+- `script.js` — experience dialogs, interactive SVG diagrams, capability filtering, project-card rendering and executive-view toggle
 - `projects.js` — independent project catalogue; edit this as you publish AI projects
 - `site-config.js` — contact and résumé link configuration
 - `assets/favicon.svg` — favicon
