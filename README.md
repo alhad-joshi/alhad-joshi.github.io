@@ -105,3 +105,8 @@ The public URL remains `https://alhad-joshi.github.io/`.
 ## Git history and personal information
 
 Removing information from the current files does not remove it from earlier Git commits. Before publishing, review both the staged diff and the repository history. `.gitignore` prevents future tracking of files but does not erase information already committed. If personal data or credentials were pushed previously, assess whether history rewriting and GitHub Support follow-up are needed; rotate credentials immediately if any secret was exposed.
+
+
+## V15 wording update
+
+Clarified the AI remediation impact metric throughout the portfolio and résumé: 90% less manual effort to remediate vulnerable software dependencies. The wording describes the effort reduced, not a reduction in vulnerabilities or elapsed remediation time.

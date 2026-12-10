@@ -197,8 +197,9 @@ code { font-family: var(--mono); font-size: .88em; background: var(--surface); p
 .resume-sheet { max-width: 1020px; margin: 0 auto; padding: 28px 34px; border: 1px solid var(--line); box-shadow: var(--shadow); background: white; }
 .resume-header { display: flex; justify-content: space-between; align-items: start; gap: 20px; padding-bottom: 12px; border-bottom: 2px solid var(--blue); }
 .resume-header h1 { font-size: 27px; margin: 0; line-height: 1; letter-spacing: -.05em; }
-.resume-title { margin: 6px 0 0; color: var(--blue); font-size: 12px; font-weight: 600; }
-.resume-contact { text-align: right; color: var(--muted); font-size: 9px; line-height: 1.6; }
+.resume-title { margin: 6px 0 0; color: var(--blue); font-size: 12px; font-weight: 600; max-width: 390px; text-wrap: balance; }
+.resume-contact { text-align: right; color: var(--muted); font-size: 9px; line-height: 1.6; max-width: 300px; }
+.resume-work-status { display: inline-block; margin-top: 2px; font-weight: 600; color: #173b70; }
 /* Clickable contact, portfolio and credential links in the résumé */
 .resume-contact a,
 .resume-bottom-grid a,
