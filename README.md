@@ -1,4 +1,4 @@
-# Alhad JOSHI — Engineering Portfolio (V13)
+# Alhad JOSHI — Engineering Portfolio (V22)
 
 A static, GitHub Pages portfolio focused on engineering leadership, Java and enterprise platforms, applied AI, integration, and production engineering. The career timeline is the main navigation structure; each relevant role includes a concise system summary and a link to its sanitised interactive architecture diagram.
 
@@ -74,8 +74,8 @@ Only live-demo and architecture URLs are rendered as project links; repository/s
 
 ## Publish to GitHub Pages
 
-1. Extract the V13 archive.
-2. Copy the contents of the `alhad-engineering-portfolio-v10` folder into the root of the existing `alhad-joshi.github.io` repository. Do not add an extra nested folder.
+1. Extract the V21 archive.
+2. Copy the contents of the `alhad-engineering-portfolio-v22` folder into the root of the existing `alhad-joshi.github.io` repository. Do not add an extra nested folder.
 3. Commit and push to the branch configured for GitHub Pages.
 4. Keep the Pages source pointed at the repository root.
 5. Hard-refresh the deployed site (`Ctrl+F5` on Windows) if the previous version is cached.
@@ -109,3 +109,16 @@ Removing information from the current files does not remove it from earlier Git 
 ## V15 wording update
 
 Clarified the AI remediation impact metric throughout the portfolio and résumé: 90% less manual effort to remediate vulnerable software dependencies. The wording describes the effort reduced, not a reduction in vulnerabilities or elapsed remediation time.
+
+
+## V21 update
+
+- Clarified ownership of the AI remediation system: the engineer designed and built both the purpose-built dependency-remediation agent and its supporting custom MCP server.
+- Updated the interactive system-flow diagram to show the AI agent and MCP server as distinct, custom-built components, including the agent-to-server tool invocation and reusable, stack-aware capabilities.
+- Updated the career timeline, engineering highlight, skills matrix and résumé wording for consistency.
+- Kept employer-specific integrations, runtime configuration, endpoints and operational details abstracted.
+
+
+## V22 update
+
+- Added a discreet `v22` portfolio version marker to the main website footer. It is intentionally small and subdued so it does not compete with the content.

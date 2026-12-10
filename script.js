@@ -6,27 +6,27 @@
 
   const blueprints = {
     "cve-agent": {
-      title: "AI-Assisted Engineering Remediation",
-      kicker: "UBS · APPLIED AI ENGINEERING",
-      subtitle: "A human-governed workflow combining vulnerability intelligence, AI-assisted analysis and reusable engineering capabilities.",
+      title: "AI-Assisted Dependency Remediation",
+      kicker: "UBS · CUSTOM AI AGENT + MCP SERVER",
+      subtitle: "A custom AI remediation agent built alongside a reusable MCP server: the agent orchestrates the workflow, while the server exposes stack-aware engineering capabilities.",
       width: 1120, height: 590,
       zones: [
         { x: 18, y: 48, w: 240, h: 490, label: "ENGINEERING CONTEXT", tone: "grey" },
         { x: 278, y: 48, w: 425, h: 490, label: "AI-ASSISTED WORKFLOW", tone: "blue" },
-        { x: 723, y: 48, w: 379, h: 490, label: "REUSABLE CAPABILITIES", tone: "green" }
+        { x: 723, y: 48, w: 379, h: 490, label: "CUSTOM MCP SERVER + TOOLS", tone: "green" }
       ],
       nodes: [
         { id:"request", x:40,y:100,w:195,h:74, label:"ENGINEERING REQUEST", title:"Remediation scope", body:"An engineer defines the work to be addressed. The illustration intentionally abstracts project-specific policies and configuration." },
         { id:"project", x:40,y:230,w:195,h:76, label:"PROJECT CONTEXT", title:"Application workspace", body:"The workflow considers the structure and dependency context of the application being maintained." },
         { id:"findings", x:40,y:390,w:195,h:84, label:"SECURITY INTELLIGENCE", title:"Vulnerability findings", body:"Structured dependency and security information provides evidence for the remediation workflow. Source systems and integration details are abstracted." },
-        { id:"agent", x:310,y:100,w:195,h:82, label:"WORKFLOW ORCHESTRATION", title:"AI-assisted workflow", body:"The agent coordinates discovery, analysis, human review, approved changes and verification." },
+        { id:"agent", x:310,y:100,w:195,h:82, label:"CUSTOM AI AGENT · BUILT", title:"Dependency remediation|agent", body:"A purpose-built AI agent developed to orchestrate the remediation lifecycle: interpret findings, assess dependencies, prepare proposed changes, request engineer approval and coordinate verification." },
         { id:"analysis", x:310,y:240,w:195,h:90, label:"ENGINEERING ANALYSIS", title:"Dependency assessment", body:"The workflow assesses dependency context, evaluates candidate updates and applies engineering guardrails before proposing a change." },
         { id:"approval", x:310,y:385,w:195,h:74, label:"HUMAN CONTROL POINT", title:"Engineer review", body:"An engineer reviews the proposed remediation and chooses which changes should proceed." },
         { id:"apply", x:540,y:385,w:140,h:74, label:"CONTROLLED CHANGE", title:"Apply & verify", body:"Approved changes are applied and checked through the appropriate build, test and dependency-verification activities." },
         { id:"delivery", x:540,y:485,w:140,h:52, label:"OPTIONAL DELIVERY", title:"Source control", body:"Delivery steps remain subject to engineer direction and normal review controls." },
-        { id:"mcp", x:750,y:100,w:325,h:78, label:"CAPABILITY BOUNDARY", title:"Custom MCP integration", body:"A reusable tool interface exposes common engineering capabilities to the agent. The workflow remains agent-orchestrated." },
-        { id:"tools", x:750,y:240,w:325,h:85, label:"COMMON ENGINEERING TOOLS", title:"Discover · assess · verify", body:"Reusable capabilities support technology discovery, dependency insight and engineering verification." },
-        { id:"adapters", x:750,y:390,w:325,h:85, label:"TECHNOLOGY ADAPTATION", title:"Stack-aware execution", body:"Technology-specific adapters provide the appropriate implementation behind a common tool interface." }
+        { id:"mcp", x:750,y:100,w:325,h:78, label:"CUSTOM MCP SERVER · BUILT", title:"Engineering capability server", body:"A custom Model Context Protocol server designed and built to give the agent access to reusable engineering operations through a consistent tool interface." },
+        { id:"tools", x:750,y:240,w:325,h:85, label:"REUSABLE SERVER CAPABILITIES", title:"Detect · assess · verify", body:"The server exposes common operations for technology detection, dependency insight and build/test verification." },
+        { id:"adapters", x:750,y:390,w:325,h:85, label:"TECHNOLOGY ADAPTATION", title:"Stack-aware adapters", body:"Technology-specific adapters implement the reusable capabilities behind the common MCP interface, keeping the agent independent of individual stack details." }
       ],
       edges: [
         { from:"request",to:"agent",label:"work intent",d:"M235 137 L310 137",lx:260,ly:126 },
@@ -36,13 +36,13 @@
         { from:"analysis",to:"approval",label:"proposed change",d:"M407 330 L407 385",lx:419,ly:363 },
         { from:"approval",to:"apply",label:"approved scope",d:"M505 422 L540 422",lx:510,ly:410 },
         { from:"apply",to:"delivery",label:"when requested",d:"M610 459 L610 485",lx:622,ly:476,dash:true},
-        { from:"agent",to:"mcp",label:"capability request",d:"M505 140 C620 140 640 140 750 140",lx:620,ly:128,dash:true},
-        { from:"mcp",to:"tools",label:"exposes",d:"M912 178 L912 240",lx:924,ly:216},
-        { from:"tools",to:"adapters",label:"technology-aware",d:"M912 325 L912 390",lx:924,ly:365},
+        { from:"agent",to:"mcp",label:"agent invokes MCP tools",d:"M505 140 C620 140 640 140 750 140",lx:606,ly:128,dash:true},
+        { from:"mcp",to:"tools",label:"exposes tools",d:"M912 178 L912 240",lx:924,ly:216},
+        { from:"tools",to:"adapters",label:"stack-specific dispatch",d:"M912 325 L912 390",lx:924,ly:365},
         { from:"analysis",to:"tools",label:"dependency insight",d:"M505 285 C620 285 640 282 750 282",lx:617,ly:273,dash:true},
         { from:"apply",to:"adapters",label:"verification",d:"M680 422 L750 422",lx:683,ly:410,dash:true}
       ],
-      outcome: "An engineer-controlled remediation workflow that combines AI-assisted analysis with reusable, technology-aware engineering capabilities.",
+      outcome: "The system pairs two components built for this workflow: a purpose-built AI agent for remediation orchestration and a custom MCP server for reusable, stack-aware engineering capabilities.",
       note: "Employer-specific platforms, configuration, integration endpoints and operational policies are intentionally abstracted."
     },
     "lgtm": {
