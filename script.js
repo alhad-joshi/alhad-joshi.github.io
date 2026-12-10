@@ -1,6 +1,9 @@
 (() => {
   "use strict";
 
+  // Canonical public contact address. Keep this aligned with index.html mailto links.
+  const PUBLIC_CONTACT_EMAIL = "alhad.joshi@thoughtful-engineering.aleeas.com";
+
   const blueprints = {
     "cve-agent": {
       title: "AI-Assisted Engineering Remediation",
@@ -484,16 +487,16 @@
   if (printButton) printButton.addEventListener("click", () => window.print());
   const copyButton = document.getElementById("copy-email");
   if (copyButton) copyButton.addEventListener("click", async () => {
-    const email = "ajoshi.coep@gmail.com";
+    // Copy the public alias explicitly; do not depend on stale or hidden page text.
     try {
       if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(email);
+        await navigator.clipboard.writeText(PUBLIC_CONTACT_EMAIL);
         showToast("Email address copied.");
       } else {
-        showToast(email);
+        showToast(PUBLIC_CONTACT_EMAIL);
       }
     } catch {
-      showToast(email);
+      showToast(PUBLIC_CONTACT_EMAIL);
     }
   });
 
@@ -501,7 +504,6 @@
     const stack = Array.isArray(project.stack) ? project.stack.slice(0, 5) : [];
     const links = [
       ["Live demo ↗", safeHttpsUrl(project.demoUrl)],
-      ["Source ↗", safeHttpsUrl(project.repoUrl)],
       ["Architecture ↗", safeHttpsUrl(project.architectureUrl)]
     ].filter(pair => pair[1]);
     return `<article class="independent-project-card">

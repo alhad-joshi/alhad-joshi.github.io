@@ -1,7 +1,7 @@
 /*
  * Independent project catalogue.
- * Add up to two public projects when ready. Each project can have its own
- * GitHub repository and GitHub Pages demo.
+ * Add up to two public projects when ready. Project cards may link to a live demo
+ * and a sanitised architecture overview. Repository/source links are not displayed.
  *
  * Example:
  * {
@@ -10,8 +10,7 @@
  *   status: "In development",
  *   summary: "A concise explanation of the problem and what the project does.",
  *   stack: ["Java", "Spring Boot", "MCP"],
- *   repoUrl: "https://github.com/alhad-joshi/your-repo",
- *   demoUrl: "https://alhad-joshi.github.io/your-repo/"
+ *   demoUrl: "https://example.com"
  * }
  */
 window.PORTFOLIO_PROJECTS = [];

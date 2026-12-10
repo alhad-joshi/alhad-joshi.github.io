@@ -65,13 +65,12 @@ window.PORTFOLIO_PROJECTS = [
     status: "Live",
     summary: "A concise explanation of the problem and what the project does.",
     stack: ["Java", "Spring Boot", "MCP"],
-    repoUrl: "https://github.com/alhad-joshi/your-repo",
-    demoUrl: "https://alhad-joshi.github.io/your-repo/"
+    demoUrl: "https://example.com"
   }
 ];
 ```
 
-Only HTTPS URLs are rendered as links. Publish only work you own and are comfortable making public; do not include confidential employer information.
+Only live-demo and architecture URLs are rendered as project links; repository/source links are intentionally not displayed. Publish only work you own and are comfortable making public; do not include confidential employer information.
 
 ## Publish to GitHub Pages
 
@@ -86,7 +85,7 @@ The public URL remains `https://alhad-joshi.github.io/`.
 ## Quality and privacy notes
 
 - Architecture diagrams are sanitised, high-level illustrations rather than internal system designs.
-- The public website deliberately omits the personal phone number; provide it directly to recruiters when appropriate.
+- The public website deliberately omits the personal phone number and GitHub repository/profile links; the résumé retains the clickable portfolio website URL. Provide a phone number directly to recruiters when appropriate.
 - The résumé is a general-purpose one-page profile, not tailored to one employer or vacancy. Review the browser print preview before sending it.
 
 
