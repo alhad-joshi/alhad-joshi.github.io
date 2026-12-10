@@ -1,6 +1,11 @@
-# Alhad JOSHI — Engineering Portfolio (V9)
+# Alhad JOSHI — Engineering Portfolio (V12)
 
 A static, GitHub Pages portfolio focused on engineering leadership, Java and enterprise platforms, applied AI, integration, and production engineering. The career timeline is the main navigation structure; each relevant role includes a concise system summary and a link to its sanitised interactive architecture diagram.
+
+## V12 updates
+
+- Made the in-page “Jump to” links visibly blue and underlined at rest, with clear hover and keyboard-focus states.
+- Reworked the architecture disclosure into a structured callout: a high-level-view label, a concise scope statement and a distinct “Discuss this architecture” email action. The callout stacks cleanly on narrow screens.
 
 ## V9 updates
 
@@ -64,8 +69,8 @@ Only HTTPS URLs are rendered as links. Publish only work you own and are comfort
 
 ## Publish to GitHub Pages
 
-1. Extract the V9 archive.
-2. Copy the contents of the `alhad-engineering-portfolio-v9` folder into the root of the existing `alhad-joshi.github.io` repository. Do not add an extra nested folder.
+1. Extract the V12 archive.
+2. Copy the contents of the `alhad-engineering-portfolio-v10` folder into the root of the existing `alhad-joshi.github.io` repository. Do not add an extra nested folder.
 3. Commit and push to the branch configured for GitHub Pages.
 4. Keep the Pages source pointed at the repository root.
 5. Hard-refresh the deployed site (`Ctrl+F5` on Windows) if the previous version is cached.
@@ -77,3 +82,20 @@ The public URL remains `https://alhad-joshi.github.io/`.
 - Architecture diagrams are sanitised, high-level illustrations rather than internal system designs.
 - The public website deliberately omits the personal phone number; provide it directly to recruiters when appropriate.
 - The résumé is a general-purpose one-page profile, not tailored to one employer or vacancy. Review the browser print preview before sending it.
+
+
+## V12 update
+- Kept the UBS architecture diagrams, but abstracted employer-specific implementation details: product-specific integrations, exact runtime configuration, internal transport/storage choices, topology and business workflow hierarchy.
+- Retained the engineering story: AI-assisted remediation with human control, standardised telemetry, legacy-to-modern migration orchestration, and task workflow / review / reporting.
+- Simplified UBS project descriptions and résumé wording to align with the higher-level public diagrams.
+- Kept the prior-employer and low-latency examples as separate, clearly scoped portfolio case studies.
+
+## Public disclosure boundary
+- UBS diagrams are illustrative capability and system-context views, not replicas of internal architecture.
+- The public version intentionally avoids exact UBS runtime settings, internal product topology, configuration, endpoint details and business workflow hierarchy.
+- Continue to check applicable employer policies and obtain internal guidance where required; abstraction reduces disclosure but is not a substitute for policy review.
+
+
+## Git history and personal information
+
+Removing information from the current files does not remove it from earlier Git commits. Before publishing, review both the staged diff and the repository history. `.gitignore` prevents future tracking of files but does not erase information already committed. If personal data or credentials were pushed previously, assess whether history rewriting and GitHub Support follow-up are needed; rotate credentials immediately if any secret was exposed.
