@@ -1,6 +1,12 @@
-# Alhad JOSHI — Engineering Portfolio (V12)
+# Alhad JOSHI — Engineering Portfolio (V13)
 
 A static, GitHub Pages portfolio focused on engineering leadership, Java and enterprise platforms, applied AI, integration, and production engineering. The career timeline is the main navigation structure; each relevant role includes a concise system summary and a link to its sanitised interactive architecture diagram.
+
+## V13 updates
+
+- Added the public portfolio URL to the one-page résumé header so exported PDFs link readers back to the live site.
+- Made the résumé email address, LinkedIn profile, Microsoft Azure Fundamentals certification reference and DELF B1 reference clickable.
+- Added visible link styling for both screen and print/PDF output. The certification links lead to official information pages, not personal credential-verification records.
 
 ## V12 updates
 
@@ -69,7 +75,7 @@ Only HTTPS URLs are rendered as links. Publish only work you own and are comfort
 
 ## Publish to GitHub Pages
 
-1. Extract the V12 archive.
+1. Extract the V13 archive.
 2. Copy the contents of the `alhad-engineering-portfolio-v10` folder into the root of the existing `alhad-joshi.github.io` repository. Do not add an extra nested folder.
 3. Commit and push to the branch configured for GitHub Pages.
 4. Keep the Pages source pointed at the repository root.
